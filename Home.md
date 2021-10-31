@@ -16,9 +16,9 @@ I plan on making a YouTube video guide on how to use the Calculator and will inc
 Please read over the 'ReadMe' Tab on the sheet prior to use. It contains a brief explanation of the main calculator along with a legend / color code.
 
 
--------------------------------- Main Features --------------------------------
+# Main Features
 
-Settings:
+**Settings**:
 -adjust your skill settings to match the game (this is critical for proper calculations).
 
 Profitability Calculator:
