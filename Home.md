@@ -1,4 +1,4 @@
-Welcome!
+# Welcome!
 
 I created this calculator so I could attempt to tackle the vast economics in Eve Echoes and hopefully come out on top making some Isk along the way as an Industrialist / Reprocessor.
 I've seen other similar calculators and YouTube videos showcasing this method but some authors decided not to share their knowledge with the community; I disagreed and thought "I can do this myself".
