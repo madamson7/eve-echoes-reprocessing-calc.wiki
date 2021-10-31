@@ -18,42 +18,42 @@ Please read over the 'ReadMe' Tab on the sheet prior to use. It contains a brief
 
 # Main Features
 
-## **Settings**:
--adjust your skill settings to match the game (this is critical for proper calculations).
+## Settings
+* adjust your skill settings to match the game (this is critical for proper calculations).
 
-Profitability Calculator:
--Item selection
--Quantity to purchase
--Taxes and Brokerage Fee breakdown
--Gross & Net Profits
--Overhead / Investment Costs
--Ore Reprocessing Efficiency indicator when selecting an Ore from the Item list
+## Profitability Calculator
+* Item selection
+* Quantity to purchase
+* Taxes and Brokerage Fee breakdown
+* Gross & Net Profits
+* Overhead / Investment Costs
+* Ore Reprocessing Efficiency indicator when selecting an Ore from the Item list
 
-How to Get Profitable Calculator:
--Enter desired Profit
--Item select carries from main Calculator
--Enter Purchase Price
--Reprocessing & selling of those items totalled into a Gross Sales category
--Net Profit per Unit
--Number of units required @ Net Profit to reach Profit Goal
+## How to Get Profitable Calculator
+* Enter desired Profit
+* Item select carries from main Calculator
+* Enter Purchase Price
+* Reprocessing & selling of those items totaled into a Gross Sales category
+* Net Profit per Unit
+* Number of units required @ Net Profit to reach Profit Goal
 
-Reprocessing Database:
--pulls in MAX yield possible for every (as far as i know) item that can be reprocessed
--allows for some of the main calculations to occur
+## Reprocessing Database
+* pulls in MAX yield possible for every (as far as I know) item that can be reprocessed
+* allows for some of the main calculations to occur
 
-Game Defaults:
--a table of the game defaults for Accounting and Reprocessing primarily
--also provides a matrix that runs the Settings Tab to allow for proper transaction percentages (taxes and brokerage fees)
+## Game Defaults
+* a table of the game defaults for Accounting and Reprocessing primarily
+* also provides a matrix that runs the Settings Tab to allow for proper transaction percentages (taxes and brokerage fees)
 
-Market Data:
-* this may be outdated * sourced from https://api.eve-echoes-market.com/market-stats/stats.csv/
--provides a method to import the selling and purchase prices of items for calculations
--I have provided a manual override entry field on the calculator should you be purchasing at a different price
+## Market Data
+sourced from https://api.eve-echoes-market.com/market-stats/stats.csv/ (**this may be outdated**)
+* provides a method to import the selling and purchase prices of items for calculations
+* I have provided a manual override entry field on the calculator should you be purchasing at a different price
 
--------------------------------- Work in Progress / Coming Soon Features --------------------------------
+# Work in Progress / Coming Soon Features
 
-Transaction Audit:
--enter your transaction history (in the Wallet section of the game) and watch it provide suggestions on how to be more profitable
+## Transaction Audit
+* enter your transaction history (in the Wallet section of the game) and watch it provide suggestions on how to be more profitable
 
-Most Profitable Item for Reprocessing:
--a somewhat predictive tool to indicate to you, based on your skills, what items you should target for purchase, reprocessing and then selling to maximize profit and increase efficiency
+## Most Profitable Item for Reprocessing
+* a somewhat predictive tool to indicate to you, based on your skills, what items you should target for purchase, reprocessing and then selling to maximize profit and increase efficiency
