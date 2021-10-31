@@ -11,14 +11,14 @@ If you find any issues please let me know. I've done some testing while making e
 
 I plan on making a YouTube video guide on how to use the Calculator and will include a link to it when it is available.
 
--------------------------------- Getting Started --------------------------------
+# Getting Started
 
 Please read over the 'ReadMe' Tab on the sheet prior to use. It contains a brief explanation of the main calculator along with a legend / color code.
 
 
 # Main Features
 
-**Settings**:
+## **Settings**:
 -adjust your skill settings to match the game (this is critical for proper calculations).
 
 Profitability Calculator:
